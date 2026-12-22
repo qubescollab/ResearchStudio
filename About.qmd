@@ -1,6 +1,6 @@
 # About the Authors {.unnumbered}
 
-These credits are based on our [course contributors table guidelines](https://www.ottrproject.org/more_features.html#giving-credits-to-contributors).
+These credits are based on our [course contributors table guidelines](https://www.ottrproject.org/more_features_credits.html).
 
 | Credits | Names |
 |---------|-------|
@@ -53,7 +53,7 @@ sessionInfo()
 <!-- Links -->
 [ottrpal]: https://github.com/ottrproject/ottrpal
 
-<!-- Fill out this table using these instructions: https://www.ottrproject.org/more_features.html#giving-credits-to-contributors
+<!-- Fill out this table using these instructions: https://www.ottrproject.org/more_features_credits.html
 For JHU courses, You will need to add Ira as a credit:
 |Content Publisher|[Ira Gooding]|
 ...

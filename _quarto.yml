@@ -3,30 +3,25 @@ project:
   output-dir: docs
 
 book:
-  title: Quarto Based OTTR Course
+  title: Quantitative Biology Research Studio
   favicon: img/favicon.ico
   bread-crumbs: false
 
   page-navigation: true
   search: true
-  repo-url: https://github.com/ottrproject/OTTR_Quarto
+  repo-url: https://github.com/QuBESCollab/ResearchStudio
   repo-actions: [edit] 
-  issue-url: https://docs.google.com/forms/d/e/1FAIpQLSfBvVELBg8lcynKj0TrzMlov1zil-Sbkh9VhMKRcSpeo1xo6g/viewform
+  issue-url: https://github.com/qubescollab/ResearchStudio/issues
   google-analytics: "G-XXXXXXXXXX"
   
   chapters:
     - index.qmd
-    - intro.qmd
-    - part: "First Section"
-      chapters:
-        - first-section-new-chapter.qmd
-    - conclusion.qmd
+    - introduction.qmd
     - About.qmd
-    - references.qmd
-  
+
   sidebar: 
     logo: "img/logo.png"
-    logo-href: "https://ottrproject.org/"
+    logo-href: "https://github.com/QuBESCollab"
     foreground: "#1B365D"
   
   page-footer:
@@ -39,9 +34,9 @@ book:
       All other materials <a href= "https://creativecommons.org/licenses/by/4.0/" style="color: #fff;"> CC-BY </a> unless noted otherwise.
     right: 
       - icon: github
-        href: https://github.com/
+        href: https://github.com/QuBESCollab/ResearchStudio
       - icon: slack
-        href: https://fhdata.slack.com/join/signup#/domain-signup
+        href: https://jhu-cmdb.slack.com
 
       
 
