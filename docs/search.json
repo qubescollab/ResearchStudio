@@ -2,11 +2,21 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "Quantitative Biology Research Studio",
+    "title": "Research Studio",
     "section": "",
-    "text": "About this Course",
+    "text": "About\nWelcome to the Quantitative Biology Research Studio! In this course, students who are starting or have started a computational project will apply modern data science and AI tools to their own research. Core skills include working with agentic AI, large-scale computing platforms, software environments, reproducible workflows, and critical evaluation of results. Each student will develop a research proposal with guidance on experimental design, tool selection, and data management. Outside of class, students will complete independent analysis of their data and peer review of classmate projects.\n\nSkills Level\n\n\n\n\n\n\nNote\n\n\n\nComputational skills Intermediate: Extension of basic computational skills introduced in Quantitative Biology Bootcamp, Lab 1, and Lab 2\nResearch skills Intermediate: Students should have a project in mind before the start of the semester to develop during the course\n\n\n\n\nLearning Goals\n\nUse and critically evaluate agentic AI for computational research\nCreate and review reproducible workflows using GitHub\nOrchestrate analyses on HPC clusters and manage software environments\nDevelop an analysis proposal detailing experimental design, tool selection, and data management",
     "crumbs": [
-      "About this Course"
+      "About"
+    ]
+  },
+  {
+    "objectID": "introduction.html",
+    "href": "introduction.html",
+    "title": "1  Introduction",
+    "section": "",
+    "text": "Quantitative Biology Overview\nThe Quantitative Biology series of courses prepares CMDB graduate students to use quantitative and computational methods in their own research. Students begin in Bootcamp with an introduction to Unix, Python, R, and git, then apply these skills to genomic datasets in Lab 1 and to computational modeling in Lab 2. The Research Studio elective provides students dedicated time to apply these and other skills to their own computational projects.\n\n\nQuantitative Biology Learning Goals\n\nWork in a command line environment and write programs to analyze biological data\nExplore and interpret large datasets using numerical and statistical methods\nPerform genomic analyses such as variant detection, differential gene expression, and genome assembly\nModel biological systems quantitatively, from biophysics to cellular and developmental biology\nConduct and critically evaluate reproducible computational research\n\n\n\nResearch Studio Overview\nComputational analysis plays a major role in biological research, but moving from structured lab exercises to an open-ended research question often presents a challenge. Research Studio bridges this gap by giving students the time, tools, and feedback to turn their own questions into well-designed analyses. While AI agents can now write much of the code, this course emphasizes the judgment that remains with the scientist: choosing the right approach, checking the results, and ensuring the work is reproducible.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
     ]
   },
   {
