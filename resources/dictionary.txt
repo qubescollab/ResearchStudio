@@ -1,3 +1,8 @@
+agentic
+Bootcamp
+callout
+CMDB
+HPC
 chapt
 bookdown
 cheatsheet
