@@ -1,1 +1,24 @@
-# About this Course {.unnumbered}
+# About {.unnumbered}
+
+Welcome to the Quantitative Biology Research Studio!
+In this course, students who are starting or have started a computational project will apply modern data science and AI tools to their own research.
+Core skills include working with agentic AI, large-scale computing platforms, software environments, reproducible workflows, and critical evaluation of results.
+Each student will develop a research proposal with guidance on experimental design, tool selection, and data management.
+Outside of class, students will complete independent analysis of their data and peer review of classmate projects.
+
+### Skills Level
+
+::: {.callout-note}
+_Computational skills_
+**Intermediate**: Extension of basic computational skills introduced in Quantitative Biology Bootcamp, Lab 1, and Lab 2
+
+_Research skills_
+**Intermediate**: Students should have a project in mind before the start of the semester to develop during the course
+:::
+
+### Learning Goals
+
+- Use and critically evaluate agentic AI for computational research
+- Create and review reproducible workflows using GitHub
+- Orchestrate analyses on HPC clusters and manage software environments
+- Develop an analysis proposal detailing experimental design, tool selection, and data management

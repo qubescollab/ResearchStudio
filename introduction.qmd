@@ -1,1 +1,21 @@
 # Introduction
+
+### Quantitative Biology Overview {.unnumbered}
+
+The Quantitative Biology series of courses prepares [CMDB graduate students](https://cmdb.jhu.edu) to use quantitative and computational methods in their own research.
+[Students begin](https://bxlab.github.io/cmdb-quantbio) in Bootcamp with an introduction to Unix, Python, R, and git, then apply these skills to genomic datasets in Lab 1 and to computational modeling in Lab 2.
+The Research Studio elective provides students dedicated time to apply these and other skills to their own computational projects.
+
+### Quantitative Biology Learning Goals {.unnumbered}
+
+1. Work in a command line environment and write programs to analyze biological data
+2. Explore and interpret large datasets using numerical and statistical methods
+3. Perform genomic analyses such as variant detection, differential gene expression, and genome assembly
+4. Model biological systems quantitatively, from biophysics to cellular and developmental biology
+5. Conduct and critically evaluate reproducible computational research
+
+### Research Studio Overview {.unnumbered}
+
+Computational analysis plays a major role in biological research, but moving from structured lab exercises to an open-ended research question often presents a challenge.
+Research Studio bridges this gap by giving students the time, tools, and feedback to turn their own questions into well-designed analyses.
+While AI agents can now write much of the code, this course emphasizes the judgment that remains with the scientist: choosing the right approach, checking the results, and ensuring the work is reproducible.
